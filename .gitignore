@@ -1,0 +1,7 @@
+# Only the published pages go to GitHub; everything else stays on this computer.
+*
+!.gitignore
+!.nojekyll
+!index.html
+!exp2.html
+!exp3.html
